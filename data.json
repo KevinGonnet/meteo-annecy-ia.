@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-11-28 12:46",
+    "mise_a_jour": "2026-11-29 13:00",
     "observations": {
-        "titre": "Point météo : Chaleur moite et ambiance de cocotte-minute sur le Centre-Est et le bassin d'Annecy",
-        "temperature_actuelle_et_ressenti": "Les températures s'élèvent encore entre 32°C et 33,3°C en fin de journée malgré un ciel couvert. En raison de l'humidité accumulée et des pluies très faibles, l'ambiance est étouffante avec des ressentis dépassant les 39,5°C par endroits.",
+        "titre": "Point de situation Centre-Est et Annecy : Chaleur lourde, moiteur et nuits tropicales",
+        "temperature_actuelle_et_ressenti": "Les températures maximales ont dépassé les 36°C localement (36.5°C à Sassenage, 36.4°C à Château-Gaillard) et oscillent encore actuellement entre 30°C et 33°C. L'humidité élevée et les averses avortées renforcent une sensation d'étouffement intense (ressenti approchant les 40). Du côté d'Annecy, après des minimales matinales souvent proches de 19°C à 20°C sous un ciel laiteux, l'ambiance reste particulièrement lourde et poisseuse.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, les nuits tropicales sont bien installées. Dans le bassin d'Annecy, la Tn a atteint 20,1°C sur les premières pentes du Veyrier. Ailleurs dans la région, les minimales nocturnes ont culminé entre 20,2°C (Sassenage), 21,7°C (Lyon) et jusqu'à 22,8°C (Grenoble)."
+        "nuit_tropicale": "Oui, largement constatée sur une grande partie du Centre-Est (Tn de 21,7°C à 22,5°C sur Lyon, 20,2°C à Sassenage, jusqu'à 22,8°C à Grenoble). Dans la cuvette d'Annecy, le seuil a été frôlé avec des Tn comprises entre 17,2°C en secteur d'aérodrome et 20,1°C sur les premières pentes du Veyrier."
     },
     "previsions_j5": {
-        "resume": "Une nouvelle vague de chaleur (la 4ème de la saison) reste confirmée pour début août avec des températures pouvant dépasser les 40 °C dans le Centre-Est (Lyon, Grenoble). Toutefois, elle s'annonce moins durable et moins étendue à l'échelle nationale que ce que prévoyaient les modèles initiaux.",
-        "changement_depuis_hier": "Nette revue à la baisse de l'intensité et de la durée : la canicule a perdu du terrain sur la moitié nord-ouest et devrait désormais s'effondrer après 4 à 5 jours d'intensité forte.",
+        "resume": "Une quatrième vague de chaleur est attendue avec un pic au tout début du mois d'août pouvant dépasser les 40 °C localement (comme à Lyon ou Grenoble). Cependant, les experts constatent une divergence et une modération progressive des modèles, limitant l'extension géographique et la durée de l'événement.",
+        "changement_depuis_hier": "Les prévisions se sont nettement modérées (« pris un sacré coup dans l'aile ») : l'intensité de la masse d'air chaud et la durée ont été révisées à la baisse, prévoyant désormais une chute des températures après 4 à 5 jours de forte chaleur.",
         "date_fin_canicule_estimee": "Autour du 4 ou 5 août 2026",
-        "fiabilite_pourcentage": 70
+        "fiabilite_pourcentage": 65
     },
     "tendances_longues": {
-        "tendance_generale": "Maintien d'un risque élevé de forte chaleur à très long terme avec d'importantes divergences entre modèles. GFS modélise une persistance de la masse d'air brûlante (goutte froide atlantique jouant le rôle de pompe à chaleur), tandis que d'autres modèles (CEP) envisagent un rafraîchissement très temporaire par le nord, sans rupture nette de la masse d'air sur le pays.",
-        "espoir_changement": "Très faible à incertain. Les tentatives de rafraîchissement apparaissent courtes ou réduites, avec le risque persistant du retour précoce des vagues de chaleur en raison du blocage des hautes pressions et de récurrences dépressionnaires au large de la péninsule Ibérique."
+        "tendance_generale": "Maintien d'une dynamique très chaude avec blocage anticyclonique persistant et risque de récurrence de gouttes froides atlantiques jouant le rôle de pompe à chaleur, entretenant la surchauffe (notamment sur la moitié sud).",
+        "espoir_changement": "Signal très faible et incertain. Les tentatives de rafraîchissement par le nord/nord-est sont très modestes, temporaires et principalement limitées au quart septentrional, sans véritable changement durable de masse d'air à l'échelle du pays."
     }
 }
