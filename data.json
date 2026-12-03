@@ -1,19 +1,6 @@
 {
-    "mise_a_jour": "2026-12-01 22:18",
-    "observations": {
-        "titre": "Point de situation : Chaleur suffocante et moiteur orageuse sur le Centre-Est et Annecy",
-        "temperature_actuelle_et_ressenti": "Les températures s'échelonnent entre 31°C et 36,5°C l'après-midi. L'humidité élevée liée aux passages nuageux et aux averses très faibles crée un effet 'cocotte-minute' généralisé, avec un index de ressenti atteignant jusqu'à 39,5°C (ex. 32°C avec 48% d'humidité). Autour d'Annecy, les températures matinales étaient comprises entre 17,2°C et 20,1°C sous un ciel laiteux et une ambiance très lourde.",
-        "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, la nuit tropicale est largement validée sur la région. Les minimales sont restées au-dessus des 20°C sur de nombreuses stations (ex. 20,1°C à Annecy-Est, 21,7°C à Lyon-Bron, 20,2°C à Sassenage et jusqu'à 22,8°C à Grenoble)."
-    },
-    "previsions_j5": {
-        "resume": "Il existe un consensus sur la mise en place d'une nouvelle vague de chaleur intense atteignant son pic début août (avec des températures pouvant dépasser 40°C dans le Centre-Est), mais une nette incertitude persiste sur sa durée et les modalités de sa fin.",
-        "changement_depuis_hier": "Les modélisations se sont légèrement modérées : la sévérité et l'étendue de la canicule ont été revues à la baisse (notamment sur le Nord-Ouest) et certains modèles prévoient désormais une baisse des températures après 4 à 5 jours.",
-        "date_fin_canicule_estimee": "Autour du 4 au 5 août 2026",
-        "fiabilite_pourcentage": 55
-    },
-    "tendances_longues": {
-        "tendance_generale": "Maintien d'une tendance très chaude avec une forte divergence entre les modèles à plus de 7 jours. GFS modélise la persistance des hautes pressions et le repositionnement d'une goutte froide sur l'Atlantique/Portugal jouant le rôle de pompe à chaleur, tandis que CEP envisage un rafraîchissement temporaire par le nord.",
-        "espoir_changement": "Signal de changement durable très faible et incertain. Bien que le scénario extrême de GFS soit jugé très isolé par rapport à son ensembliste, la possibilité d'un rafraîchissement reste trop limitée ou trop courte, avec un risque persistant de poursuite ou de nouvelle reprise caniculaire."
-    }
+    "mise_a_jour": "2026-12-03 03:30",
+    "observations": null,
+    "previsions_j5": null,
+    "tendances_longues": null
 }
