@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-04 05:00",
+    "mise_a_jour": "2026-12-05 13:00",
     "observations": {
-        "titre": "Point de situation : Chaleur poisseuse et nuits tropicales sur le Centre-Est et le bassin d'Annecy",
-        "temperature_actuelle_et_ressenti": "Les températures s'échelonnent actuellement entre 32°C et 33,3°C sur la région, après des maxima grimpant jusqu'à 36,5°C (notamment vers Grenoble/Sassenage). L'humidité importante sous les passages nuageux génère un ressenti lourd et étouffant (« effet cocotte-minute ») approchant ou dépassant les 39,5°C d'humidex.",
-        "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui pour une grande partie de la région (Tn de 21,7°C à Lyon-Bron, 22,8°C à Grenoble et >20°C sur les collines). Dans la cuvette d'Annecy, le seuil a été frôlé voire atteint localement avec des Tn de 19,1°C à 20,1°C au pied du Veyrier."
+        "titre": "Bulletin météo Centre-Est et bassin d'Annecy : lourdeur extrême et ressenti étouffant",
+        "temperature_actuelle_et_ressenti": "Les températures actuelles oscillent généralement entre 27°C et 33°C après des pics maximaux ayant atteint 35°C à 36,5°C (notamment vers Grenoble et la Bresse). L'humidité élevée sous un ciel laiteux à couvert génère un ressenti (humidex) éprouvant approchant ou dépassant les 40, avec un effet 'cocotte-minute' marqué et très peu de rafraîchissement sous les orages.",
+        "indice_epuisement_sur_10": 9,
+        "nuit_tropicale": "Nuit tropicale confirmée sur une grande partie du Centre-Est (Tn de 21,7°C à Lyon, 20,2°C à Sassenage, jusqu'à 22,8°C à Grenoble). Dans le bassin d'Annecy, le seuil a été frôlé avec des Tn entre 17,2°C et 19,7°C en général, et franchi sur les premières pentes de l'Est (20,1°C au Veyrier)."
     },
     "previsions_j5": {
-        "resume": "Une quatrième vague de chaleur est confirmée pour la fin juillet et le début du mois d'août, avec des températures maximales pouvant dépasser les 40 °C dans le Centre-Est. Cependant, les prévisions récentes montrent une baisse d'intensité et de durée par rapport aux scénarios extrêmes initiaux, avec une chute des températures envisagée après 4 à 5 jours de forte chaleur, bien que des incertitudes persistent sur l'échéance exacte de fin.",
-        "changement_depuis_hier": "Les modélisations extrêmes se sont modérées : la canicule s'annonce moins durable et étendue que prévu il y a 3-4 jours, n'affectant plus le Nord-Ouest et s'incurvant plus rapidement vers le bas après le pic initial.",
-        "date_fin_canicule_estimee": "Autour du 4-5 août",
+        "resume": "Une nouvelle vague de chaleur intense est confirmée pour la fin juillet et le début août, avec des températures pouvant dépasser 40°C sur le Centre-Est (Lyon, Grenoble). Cependant, l'ampleur et la durée globale de la canicule ont été revues à la baisse par rapport aux modélisations précédentes, avec une disparition du risque sur le Nord-Ouest.",
+        "changement_depuis_hier": "Les prévisions récentes ont nettement atténué l'intensité et l'étendue géographique de l'épisode canonique : la canicule est désormais vue comme plus courte (4 à 5 jours) avant une baisse des températures.",
+        "date_fin_canicule_estimee": "Autour du 4 ou 5 août",
         "fiabilite_pourcentage": 65
     },
     "tendances_longues": {
-        "tendance_generale": "Maintien d'une tendance très chaude avec une forte incertitude sur le positionnement d'une goutte froide atlantique. Le risque d'un blocage chaud persistant ou d'un nouvel effet 'pompe à chaleur' reste élevé (scénario GFS), bien que les modèles restent divisés face à une possible poussée temporaire d'air plus frais par le nord.",
-        "espoir_changement": "Faible à très incertain. Le changement de masse d'air peine à se concrétiser : les gouttes froides ont du mal à pénétrer sur la France et le rafraîchissement envisagé par le nord s'annonce très modeste et principalement limité au nord du pays, tandis que la réserve d'air très chaud persiste au sud."
+        "tendance_generale": "Maintien d'une tendance très chaude à extrême. Les modèles (notamment GFS et CEP) hésitent mais s'orientent vers la persistance ou la réitération de blocages chauds, alimentés par des gouttes froides sur l'Atlantique ou le Portugal faisant office de pompe à chaleur.",
+        "espoir_changement": "Très faible. Aucun signal robuste de changement durable de masse d'air n'est modélisé : les tentatives de rafraîchissement restent très modestes, temporaires ou cantonnées au Nord, tandis que la menace d'une nouvelle vague de chaleur (4ème VDC) prédomine à long terme."
     }
 }
