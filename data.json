@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-05 13:00",
+    "mise_a_jour": "2026-12-06 12:57",
     "observations": {
-        "titre": "Bulletin météo Centre-Est et bassin d'Annecy : lourdeur extrême et ressenti étouffant",
-        "temperature_actuelle_et_ressenti": "Les températures actuelles oscillent généralement entre 27°C et 33°C après des pics maximaux ayant atteint 35°C à 36,5°C (notamment vers Grenoble et la Bresse). L'humidité élevée sous un ciel laiteux à couvert génère un ressenti (humidex) éprouvant approchant ou dépassant les 40, avec un effet 'cocotte-minute' marqué et très peu de rafraîchissement sous les orages.",
-        "indice_epuisement_sur_10": 9,
-        "nuit_tropicale": "Nuit tropicale confirmée sur une grande partie du Centre-Est (Tn de 21,7°C à Lyon, 20,2°C à Sassenage, jusqu'à 22,8°C à Grenoble). Dans le bassin d'Annecy, le seuil a été frôlé avec des Tn entre 17,2°C et 19,7°C en général, et franchi sur les premières pentes de l'Est (20,1°C au Veyrier)."
+        "titre": "Bilan météo : Chaleur poisseuse et nuits tropicales sur Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les températures maximales atteignent 31°C à 36,5°C selon les secteurs (jusqu'à 36,5°C à Sassenage et 35°C à Grenoble). Avec le ciel laiteux et l'humidité des rares averses, l'ambiance est qualifiée de « cocotte-minute » très lourde, poussant le ressenti jusqu'à 39,5°C.",
+        "indice_epuisement_sur_10": 8,
+        "nuit_tropicale": "Oui, de nombreuses Tn tropicales (> 20°C) ont été enregistrées sur le Centre-Est, notamment à Lyon (21,7°C), Grenoble (22,8°C), Sassenage (20,2°C) et sur les premières pentes d'Annecy-Est (20,1°C)."
     },
     "previsions_j5": {
-        "resume": "Une nouvelle vague de chaleur intense est confirmée pour la fin juillet et le début août, avec des températures pouvant dépasser 40°C sur le Centre-Est (Lyon, Grenoble). Cependant, l'ampleur et la durée globale de la canicule ont été revues à la baisse par rapport aux modélisations précédentes, avec une disparition du risque sur le Nord-Ouest.",
-        "changement_depuis_hier": "Les prévisions récentes ont nettement atténué l'intensité et l'étendue géographique de l'épisode canonique : la canicule est désormais vue comme plus courte (4 à 5 jours) avant une baisse des températures.",
-        "date_fin_canicule_estimee": "Autour du 4 ou 5 août",
-        "fiabilite_pourcentage": 65
+        "resume": "Une nouvelle vague de chaleur (la 4e de la saison) s'installe à partir du milieu de semaine avec des températures très élevées pouvant dépasser 40°C dans le Centre-Est. Un consensus existe sur le pic d'intensité prévu début août, mais une incertitude persiste quant à sa durée exacte et à la date précise du rafraîchissement.",
+        "changement_depuis_hier": "Les orages prévus ont été un échec par rapport aux modélisations et la portée nationale de la canicule a été légèrement revue à la baisse (le Nord-Ouest est épargné), même si le Sud-Est reste particulièrement exposé.",
+        "date_fin_canicule_estimee": "Entre le 4 et le 6 août 2026 (incertaine)",
+        "fiabilite_pourcentage": 55
     },
     "tendances_longues": {
-        "tendance_generale": "Maintien d'une tendance très chaude à extrême. Les modèles (notamment GFS et CEP) hésitent mais s'orientent vers la persistance ou la réitération de blocages chauds, alimentés par des gouttes froides sur l'Atlantique ou le Portugal faisant office de pompe à chaleur.",
-        "espoir_changement": "Très faible. Aucun signal robuste de changement durable de masse d'air n'est modélisé : les tentatives de rafraîchissement restent très modestes, temporaires ou cantonnées au Nord, tandis que la menace d'une nouvelle vague de chaleur (4ème VDC) prédomine à long terme."
+        "tendance_generale": "Maintien d'une masse d'air très chaude et d'un risque élevé de réitération des vagues de chaleur, en raison de gouttes froides récurrentes sur l'Atlantique/Portugal jouant le rôle de pompe à chaleur.",
+        "espoir_changement": "Faible et très incertain. Le rafraîchissement envisagé s'annonce modeste et temporaire, sans signal clair de fin durable du blocage chaud à long terme."
     }
 }
