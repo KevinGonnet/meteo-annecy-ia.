@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-06 12:57",
+    "mise_a_jour": "2026-12-07 14:48",
     "observations": {
-        "titre": "Bilan météo : Chaleur poisseuse et nuits tropicales sur Annecy et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les températures maximales atteignent 31°C à 36,5°C selon les secteurs (jusqu'à 36,5°C à Sassenage et 35°C à Grenoble). Avec le ciel laiteux et l'humidité des rares averses, l'ambiance est qualifiée de « cocotte-minute » très lourde, poussant le ressenti jusqu'à 39,5°C.",
+        "titre": "Bilan météo : Chaleur étouffante et moite sur Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les températures maximales ont oscillé entre 32°C et 36,5°C dans la région. Avec l'humidité apportée par de rares averses orageuses, l'ambiance est qualifiée de 'cocotte-minute' ou d'infâme, générant un ressenti dépassant régulièrement les 39,5.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, de nombreuses Tn tropicales (> 20°C) ont été enregistrées sur le Centre-Est, notamment à Lyon (21,7°C), Grenoble (22,8°C), Sassenage (20,2°C) et sur les premières pentes d'Annecy-Est (20,1°C)."
+        "nuit_tropicale": "Plusieurs nuits tropicales sont confirmées dans la région (Tn de 20,2°C à Sassenage, 21,7°C à Lyon, jusqu'à 22,8°C à Grenoble). Dans le bassin d'Annecy, la nuit est restée très lourde avec des Tn frôlant le seuil (19,1°C à 19,7°C) et le franchissant sur les pentes de l'Est (20,1°C)."
     },
     "previsions_j5": {
-        "resume": "Une nouvelle vague de chaleur (la 4e de la saison) s'installe à partir du milieu de semaine avec des températures très élevées pouvant dépasser 40°C dans le Centre-Est. Un consensus existe sur le pic d'intensité prévu début août, mais une incertitude persiste quant à sa durée exacte et à la date précise du rafraîchissement.",
-        "changement_depuis_hier": "Les orages prévus ont été un échec par rapport aux modélisations et la portée nationale de la canicule a été légèrement revue à la baisse (le Nord-Ouest est épargné), même si le Sud-Est reste particulièrement exposé.",
-        "date_fin_canicule_estimee": "Entre le 4 et le 6 août 2026 (incertaine)",
-        "fiabilite_pourcentage": 55
+        "resume": "Il y a un consensus fort sur l'installation d'une nouvelle vague de chaleur très intense à la fin juillet et au début août, avec des températures dépassant probablement les 40°C dans le Centre-Est. En revanche, il subsiste une incertitude quant à sa durée : certains prévoient un effondrement des températures après 4 à 5 jours, tandis que d'autres redoutent un épisode plus durable.",
+        "changement_depuis_hier": "Les modèles ont revu légèrement à la baisse l'intensité et l'extension géographique de la canicule par rapport aux scénarios extrêmes envisagés quelques jours plus tôt, bien que le pic thermique reste très élevé.",
+        "date_fin_canicule_estimee": "Début août (autour du 4 au 5 août)",
+        "fiabilite_pourcentage": 60
     },
     "tendances_longues": {
-        "tendance_generale": "Maintien d'une masse d'air très chaude et d'un risque élevé de réitération des vagues de chaleur, en raison de gouttes froides récurrentes sur l'Atlantique/Portugal jouant le rôle de pompe à chaleur.",
-        "espoir_changement": "Faible et très incertain. Le rafraîchissement envisagé s'annonce modeste et temporaire, sans signal clair de fin durable du blocage chaud à long terme."
+        "tendance_generale": "Maintien d'une tendance très chaude à dominante anticyclonique ou d'origine thermodynamique (pompe à chaleur alimentée par des gouttes froides récurrentes sur l'Atlantique/Portugal). L'air chaud et bloqué tend à persister sur le pays, malgré des hésitations modélisées.",
+        "espoir_changement": "Signal très faible et incertain. Les tentatives de rafraîchissement par le nord sont trop courtes ou isolées, laissant craindre la poursuite du blocage chaud ou le départ d'une nouvelle vague de chaleur."
     }
 }
