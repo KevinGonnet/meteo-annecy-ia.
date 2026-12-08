@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-07 14:48",
+    "mise_a_jour": "2026-12-08 15:14",
     "observations": {
-        "titre": "Bilan météo : Chaleur étouffante et moite sur Annecy et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les températures maximales ont oscillé entre 32°C et 36,5°C dans la région. Avec l'humidité apportée par de rares averses orageuses, l'ambiance est qualifiée de 'cocotte-minute' ou d'infâme, générant un ressenti dépassant régulièrement les 39,5.",
+        "titre": "Point météo Centre-Est et Annecy : Chaleur lourde, touffeur et nuits tropicales",
+        "temperature_actuelle_et_ressenti": "Températures maximales fréquemment comprises entre 31°C et 36,5°C sur la région. Malgré des passages nuageux et quelques rares orages/virgas, l'humidité très élevée génère une ambiance de « cocotte-minute » avec un indice ressenti (Humidex) approchant régulièrement les 40.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Plusieurs nuits tropicales sont confirmées dans la région (Tn de 20,2°C à Sassenage, 21,7°C à Lyon, jusqu'à 22,8°C à Grenoble). Dans le bassin d'Annecy, la nuit est restée très lourde avec des Tn frôlant le seuil (19,1°C à 19,7°C) et le franchissant sur les pentes de l'Est (20,1°C)."
+        "nuit_tropicale": "Oui, largement observée sur le Centre-Est avec des Tn dépassant souvent les 20°C à 23°C (notamment sur les agglomérations lyonnaise et grenobloise ainsi que sur les collines), et affleurant la barre des 20°C autour du bassin d'Annecy (19,5°C à 20,1°C)."
     },
     "previsions_j5": {
-        "resume": "Il y a un consensus fort sur l'installation d'une nouvelle vague de chaleur très intense à la fin juillet et au début août, avec des températures dépassant probablement les 40°C dans le Centre-Est. En revanche, il subsiste une incertitude quant à sa durée : certains prévoient un effondrement des températures après 4 à 5 jours, tandis que d'autres redoutent un épisode plus durable.",
-        "changement_depuis_hier": "Les modèles ont revu légèrement à la baisse l'intensité et l'extension géographique de la canicule par rapport aux scénarios extrêmes envisagés quelques jours plus tôt, bien que le pic thermique reste très élevé.",
-        "date_fin_canicule_estimee": "Début août (autour du 4 au 5 août)",
-        "fiabilite_pourcentage": 60
+        "resume": "Une 4ème vague de chaleur se confirme pour la fin juillet et le début août avec des températures pouvant dépasser 40°C dans le Centre-Est (Lyon, Grenoble). Cependant, un consensus émerge sur le fait qu'elle devrait être moins extrême et moins durable que redouté initialement, avec un effondrement des températures envisagé après 4 à 5 jours de fortes chaleurs.",
+        "changement_depuis_hier": "Modération des prévisions : la canicule a été revue à la baisse en intensité et en durée comparativement aux modélisations très agressives d'il y a 3-4 jours. L'épisode touche principalement le Sud-Est et le Centre-Est plutôt que l'ensemble du pays.",
+        "date_fin_canicule_estimee": "Autour du 4 au 5 août 2026",
+        "fiabilite_pourcentage": 65
     },
     "tendances_longues": {
-        "tendance_generale": "Maintien d'une tendance très chaude à dominante anticyclonique ou d'origine thermodynamique (pompe à chaleur alimentée par des gouttes froides récurrentes sur l'Atlantique/Portugal). L'air chaud et bloqué tend à persister sur le pays, malgré des hésitations modélisées.",
-        "espoir_changement": "Signal très faible et incertain. Les tentatives de rafraîchissement par le nord sont trop courtes ou isolées, laissant craindre la poursuite du blocage chaud ou le départ d'une nouvelle vague de chaleur."
+        "tendance_generale": "Maintien d'un blocage anticyclonique solide sur le nord de l'Europe (Grande-Bretagne à la Scandinavie), combiné à des gouttes froides récurrentes entre l'Atlantique et le Portugal jouant le rôle de pompe à chaleur. Cette configuration bloque le décalage des masses d'air chaud et fait craindre l'enchaînement d'une nouvelle vague de chaleur à très chaud terme.",
+        "espoir_changement": "Très faible à nul. Les signaux de rafraîchissement apportés par le nord-est s'avèrent très modestes, éphémères ou repoussés. Bien que le modèle GFS soit parfois isolé dans ses scénarios les plus extrêmes, la résistance des hautes pressions et le risque de blocage limitent fortement les chances d'un changement durable de masse d'air à plus de 7 jours."
     }
 }
