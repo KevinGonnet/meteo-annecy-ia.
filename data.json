@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-08 15:14",
+    "mise_a_jour": "2026-12-09 17:42",
     "observations": {
-        "titre": "Point météo Centre-Est et Annecy : Chaleur lourde, touffeur et nuits tropicales",
-        "temperature_actuelle_et_ressenti": "Températures maximales fréquemment comprises entre 31°C et 36,5°C sur la région. Malgré des passages nuageux et quelques rares orages/virgas, l'humidité très élevée génère une ambiance de « cocotte-minute » avec un indice ressenti (Humidex) approchant régulièrement les 40.",
+        "titre": "Bilan météo : Chaleur moite et nuit tropicale sur le Centre-Est et le bassin d'Annecy",
+        "temperature_actuelle_et_ressenti": "Les températures oscillent généralement entre 32°C et 36,5°C sur la région. En raison d'une forte humidité alimentée par de courtes averses orageuses, l'effet 'cocotte-minute' provoque un ressenti très lourd dépassant parfois les 39 d'indice humidex.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, largement observée sur le Centre-Est avec des Tn dépassant souvent les 20°C à 23°C (notamment sur les agglomérations lyonnaise et grenobloise ainsi que sur les collines), et affleurant la barre des 20°C autour du bassin d'Annecy (19,5°C à 20,1°C)."
+        "nuit_tropicale": "Oui, confirmée dans plusieurs secteurs du Centre-Est et très proche du seuil sur le bassin d'Annecy (20,1°C sur les pentes du Veyrier, 21,7°C à Lyon, 20,2°C à Sassenage et jusqu'à 22,8°C à Grenoble)."
     },
     "previsions_j5": {
-        "resume": "Une 4ème vague de chaleur se confirme pour la fin juillet et le début août avec des températures pouvant dépasser 40°C dans le Centre-Est (Lyon, Grenoble). Cependant, un consensus émerge sur le fait qu'elle devrait être moins extrême et moins durable que redouté initialement, avec un effondrement des températures envisagé après 4 à 5 jours de fortes chaleurs.",
-        "changement_depuis_hier": "Modération des prévisions : la canicule a été revue à la baisse en intensité et en durée comparativement aux modélisations très agressives d'il y a 3-4 jours. L'épisode touche principalement le Sud-Est et le Centre-Est plutôt que l'ensemble du pays.",
-        "date_fin_canicule_estimee": "Autour du 4 au 5 août 2026",
+        "resume": "Une nouvelle vague de chaleur très intense est confirmée avec des températures pouvant dépasser les 40°C sur le Centre-Est autour du début du mois d'août, mais des incertitudes persistent quant à sa durée exacte.",
+        "changement_depuis_hier": "Les prévisions se sont légèrement modérées : l'intensité globale et l'étendue géographique de la canicule ont été revues à la baisse par rapport aux scénarios extrêmes envisagés quelques jours plus tôt.",
+        "date_fin_canicule_estimee": "Entre le 4 et le 5 août 2026",
         "fiabilite_pourcentage": 65
     },
     "tendances_longues": {
-        "tendance_generale": "Maintien d'un blocage anticyclonique solide sur le nord de l'Europe (Grande-Bretagne à la Scandinavie), combiné à des gouttes froides récurrentes entre l'Atlantique et le Portugal jouant le rôle de pompe à chaleur. Cette configuration bloque le décalage des masses d'air chaud et fait craindre l'enchaînement d'une nouvelle vague de chaleur à très chaud terme.",
-        "espoir_changement": "Très faible à nul. Les signaux de rafraîchissement apportés par le nord-est s'avèrent très modestes, éphémères ou repoussés. Bien que le modèle GFS soit parfois isolé dans ses scénarios les plus extrêmes, la résistance des hautes pressions et le risque de blocage limitent fortement les chances d'un changement durable de masse d'air à plus de 7 jours."
+        "tendance_generale": "Maintien d'une tendance très chaude à caniculaire. Les modèles à plus de 7 jours (notamment GFS) envisagent le repositionnement de gouttes froides sur l'Atlantique/Portugal agissant comme des pompes à chaleur et entretenant des températures très élevées.",
+        "espoir_changement": "Très faible et incertain. Les tentatives de rafraîchissement par le nord restent très modestes ou très temporaires (notamment sur le Sud), et le risque d'une nouvelle vague de chaleur l'emporte sur un véritable changement de masse d'air durable."
     }
 }
