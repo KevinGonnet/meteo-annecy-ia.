@@ -1,16 +1,19 @@
 {
-    "mise_a_jour": "2026-12-10 19:19",
+    "mise_a_jour": "2026-12-11 20:32",
     "observations": {
-        "titre": "Point météo Centre-Est et Annecy : Chaleur étouffante et ambiance lourde",
-        "temperature_actuelle_et_ressenti": "Les températures oscillent généralement entre 32°C et 33,5°C (avec des maximas à 36,5°C). L'humidité élevée sous un ciel voilé à couvert produit un ressenti particulièrement étouffant, avec un indice d'humidex frôlant les 40.",
+        "titre": "Point de situation : Chaleur lourde et moite sur le Centre-Est et le bassin d'Annecy",
+        "temperature_actuelle_et_ressenti": "Des températures maximales ont atteint 33°C à 36,5°C sur le Centre-Est. Actuellement, le mercure reste élevé (entre 29°C et 33°C) sous un ciel lourd et voilé, générant une ambiance étouffante de type 'cocotte-minute' avec un ressenti atteignant parfois près de 40 en raison de l'humidité.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, confirmée sur plusieurs secteurs avec des minimales ne descendant pas sous les 20°C (ex. 20,1°C sur les pentes d'Annecy-Est, 20,2°C à Sassenage, et plus de 21°C à 22°C sur le bassin lyonnais et grenoblois)."
+        "nuit_tropicale": "Oui, de nombreuses nuits tropicales ont été validées dans la région (Tn de 20,2°C à Sassenage, 21,7°C à Lyon et jusqu'à 22,8°C à Grenoble). Dans le bassin d'Annecy, la nuit a été très douce mais reste tout juste sous le seuil tropical en plaine (17,2°C à 19,7°C), bien qu'il ait été dépassé sur les premières pentes du Veyrier avec 20,1°C."
     },
     "previsions_j5": {
-        "resume": "Il y a un consensus sur le retour d'une nouvelle vague de chaleur très intense atteignant son pic début août avec des températures pouvant dépasser 40°C dans le Centre-Est. Cependant, une incertitude persiste quant à sa durée exacte et la baisse des températures qui suivrait.",
-        "changement_depuis_hier": "Les modélisations récentes ont revu à la baisse l'étendue et l'intensité globale de la canicule sur le pays, la rendant moins durable et plus localisée sur le Sud-Est/Centre-Est.",
-        "date_fin_canicule_estimee": "4 à 5 août 2026",
-        "fiabilite_pourcentage": 60
+        "resume": "Après un répit temporaire et des orages décevants, une nouvelle vague de chaleur intense s'installe fin juillet/début août avec des températures pouvant dépasser 40°C dans le Centre-Est (Lyon, Grenoble). Toutefois, un essoufflement est attendu plus rapidement que redouté.",
+        "changement_depuis_hier": "Les prévisions d'intensité et de durée ont été revues à la baisse : la canicule ne concerne plus le Nord-Ouest, est réduite au Sud et devrait s'effondrer après 4 à 5 jours d'exposition.",
+        "date_fin_canicule_estimee": "Début août (après 4 à 5 jours de fortes chaleurs)",
+        "fiabilite_pourcentage": 65
     },
-    "tendances_longues": null
+    "tendances_longues": {
+        "tendance_generale": "Maintien d'un blocage chaud et incertain à long terme. Les modélisations hésitent fortement entre la persistance de hautes pressions alimentées par des gouttes froides atlantiques (jouant le rôle de pompes à chaleur) et de rares tentatives d'incursions plus fraîches par le nord.",
+        "espoir_changement": "Très faible à court/moyen terme. Bien que le scénario le plus extrême de GFS soit jugé isolé, le signal d'un changement net et durable de masse d'air reste très indécis, avec un risque élevé de poursuite ou de reprise des fortes chaleurs."
+    }
 }
