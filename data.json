@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-11 20:32",
+    "mise_a_jour": "2026-12-12 19:21",
     "observations": {
-        "titre": "Point de situation : Chaleur lourde et moite sur le Centre-Est et le bassin d'Annecy",
-        "temperature_actuelle_et_ressenti": "Des températures maximales ont atteint 33°C à 36,5°C sur le Centre-Est. Actuellement, le mercure reste élevé (entre 29°C et 33°C) sous un ciel lourd et voilé, générant une ambiance étouffante de type 'cocotte-minute' avec un ressenti atteignant parfois près de 40 en raison de l'humidité.",
+        "titre": "Point situation Centre-Est & Bassin d'Annecy : Chaleur lourde et ambiance de cocotte-minute",
+        "temperature_actuelle_et_ressenti": "Les températures s'échelonnent généralement entre 32°C et 33,3°C au cours de la journée (avec des pics observés jusqu'à 36,5°C en Isère). L'humidité élevée sous couvercle nuageux rend l'air extrêmement lourd, propulsant le ressenti jusqu'à 39,5°C.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, de nombreuses nuits tropicales ont été validées dans la région (Tn de 20,2°C à Sassenage, 21,7°C à Lyon et jusqu'à 22,8°C à Grenoble). Dans le bassin d'Annecy, la nuit a été très douce mais reste tout juste sous le seuil tropical en plaine (17,2°C à 19,7°C), bien qu'il ait été dépassé sur les premières pentes du Veyrier avec 20,1°C."
+        "nuit_tropicale": "Nuits tropicales avérées sur la majeure partie du Centre-Est (Tn de 20°C à 22,8°C sur Grenoble et Lyon). Sur le bassin d'Annecy, la barre des 20°C a été approchée à franchie localement (17,2°C à Meythet jusqu'à 20,1°C sur les pentes du Veyrier)."
     },
     "previsions_j5": {
-        "resume": "Après un répit temporaire et des orages décevants, une nouvelle vague de chaleur intense s'installe fin juillet/début août avec des températures pouvant dépasser 40°C dans le Centre-Est (Lyon, Grenoble). Toutefois, un essoufflement est attendu plus rapidement que redouté.",
-        "changement_depuis_hier": "Les prévisions d'intensité et de durée ont été revues à la baisse : la canicule ne concerne plus le Nord-Ouest, est réduite au Sud et devrait s'effondrer après 4 à 5 jours d'exposition.",
-        "date_fin_canicule_estimee": "Début août (après 4 à 5 jours de fortes chaleurs)",
+        "resume": "Une nouvelle vague de chaleur s'installe pour la fin juillet avec un pic attendu au tout début du mois d'août où les 40°C pourraient être dépassés dans le Centre-Est (Lyon, Grenoble). Cependant, il existe une incertitude sur sa durée exacte, les derniers modèles prévoyant une baisse d'intensité et une fin plus rapide qu'initialement redouté.",
+        "changement_depuis_hier": "Les prévisions se sont modérées : la canicule a été revue à la baisse en intensité et en étendue géographique, ne durant plus que 4 à 5 jours avant de s'effondrer.",
+        "date_fin_canicule_estimee": "Autour du 4 au 5 août",
         "fiabilite_pourcentage": 65
     },
     "tendances_longues": {
-        "tendance_generale": "Maintien d'un blocage chaud et incertain à long terme. Les modélisations hésitent fortement entre la persistance de hautes pressions alimentées par des gouttes froides atlantiques (jouant le rôle de pompes à chaleur) et de rares tentatives d'incursions plus fraîches par le nord.",
-        "espoir_changement": "Très faible à court/moyen terme. Bien que le scénario le plus extrême de GFS soit jugé isolé, le signal d'un changement net et durable de masse d'air reste très indécis, avec un risque élevé de poursuite ou de reprise des fortes chaleurs."
+        "tendance_generale": "Maintien d'une tendance globale très chaude et potentiellement durable. Les modélisations restent très hésitantes et divergentes à long terme : GFS persiste à isoler une goutte froide sur l'Atlantique/Portugal agissant comme une pompe à chaleur (risquant d'enchaîner sur une nouvelle vague de chaleur), tandis que CEP entrevoit une tentative de poussée d'un flux nordique plus frais par le nord du pays.",
+        "espoir_changement": "Très faible à incertain. Le signal de fin de blocage est très hésitant : si un rafraîchissement temporaire et modeste reste envisagé sur la moitié nord (via CEP), le risque de persistance ou de reprise des très fortes chaleurs par le sud reste élevé et redouté."
     }
 }
