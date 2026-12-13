@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-12 19:21",
+    "mise_a_jour": "2026-12-13 18:53",
     "observations": {
-        "titre": "Point situation Centre-Est & Bassin d'Annecy : Chaleur lourde et ambiance de cocotte-minute",
-        "temperature_actuelle_et_ressenti": "Les températures s'échelonnent généralement entre 32°C et 33,3°C au cours de la journée (avec des pics observés jusqu'à 36,5°C en Isère). L'humidité élevée sous couvercle nuageux rend l'air extrêmement lourd, propulsant le ressenti jusqu'à 39,5°C.",
+        "titre": "Bulletin météo : Chaleur accablante et ambiance moite sur Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les températures maximales ont grimpé entre 31°C et 36,5°C selon les secteurs du Centre-Est. L'humidité élevée et les rares averses orageuses renforcent la lourdeur ambiante avec un effet « cocotte-minute », poussant l'indice de ressenti (humidex) jusqu'à 39,5 par endroits.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Nuits tropicales avérées sur la majeure partie du Centre-Est (Tn de 20°C à 22,8°C sur Grenoble et Lyon). Sur le bassin d'Annecy, la barre des 20°C a été approchée à franchie localement (17,2°C à Meythet jusqu'à 20,1°C sur les pentes du Veyrier)."
+        "nuit_tropicale": "Oui pour une grande partie du Centre-Est (Tn supérieures à 20°C à 23,4°C sur Grenoble, Lyon et les collines). Dans le bassin d'Annecy, la nuit a été particulièrement douce, frôlant le seuil tropical avec des Tn comprises entre 17,2°C et 19,7°C en général, et atteignant 20,1°C sur les pentes d'Annecy-Est."
     },
     "previsions_j5": {
-        "resume": "Une nouvelle vague de chaleur s'installe pour la fin juillet avec un pic attendu au tout début du mois d'août où les 40°C pourraient être dépassés dans le Centre-Est (Lyon, Grenoble). Cependant, il existe une incertitude sur sa durée exacte, les derniers modèles prévoyant une baisse d'intensité et une fin plus rapide qu'initialement redouté.",
-        "changement_depuis_hier": "Les prévisions se sont modérées : la canicule a été revue à la baisse en intensité et en étendue géographique, ne durant plus que 4 à 5 jours avant de s'effondrer.",
-        "date_fin_canicule_estimee": "Autour du 4 au 5 août",
-        "fiabilite_pourcentage": 65
+        "resume": "Il existe un consensus sur une nouvelle hausse des températures avec un pic très chaud (>40°C) au tout début du mois d'août, mais une incertitude grandissante demeure sur la durée exacte de cette vague de chaleur, les derniers modèles ayant revu à la baisse son intensité globale et son étendue.",
+        "changement_depuis_hier": "Les prévisions d'extrême chaleur ont été légèrement modérées : l'épisode caniculaire semble plus court et moins étendu géographiquement qu'initialement modélisé il y a quelques jours.",
+        "date_fin_canicule_estimee": "Début août (après 4 à 5 jours de fortes chaleurs)",
+        "fiabilite_pourcentage": 60
     },
     "tendances_longues": {
-        "tendance_generale": "Maintien d'une tendance globale très chaude et potentiellement durable. Les modélisations restent très hésitantes et divergentes à long terme : GFS persiste à isoler une goutte froide sur l'Atlantique/Portugal agissant comme une pompe à chaleur (risquant d'enchaîner sur une nouvelle vague de chaleur), tandis que CEP entrevoit une tentative de poussée d'un flux nordique plus frais par le nord du pays.",
-        "espoir_changement": "Très faible à incertain. Le signal de fin de blocage est très hésitant : si un rafraîchissement temporaire et modeste reste envisagé sur la moitié nord (via CEP), le risque de persistance ou de reprise des très fortes chaleurs par le sud reste élevé et redouté."
+        "tendance_generale": "Maintien d'une tendance très chaude à caniculaire à plus de 7 jours. La récurrence de gouttes froides positionnées sur l'Atlantique ou le Portugal continue de faire office de pompe à chaleur, bloquant l'arrivée durable de l'air frais.",
+        "espoir_changement": "Très faible. Les timides tentatives de rafraîchissement restent très modestes, temporaires et limitées. Aucun signal solide de rupture du blocage anticyclonique ou de changement durable de masse d'air n'apparaît."
     }
 }
