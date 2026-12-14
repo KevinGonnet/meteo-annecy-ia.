@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-13 18:53",
+    "mise_a_jour": "2026-12-14 20:30",
     "observations": {
-        "titre": "Bulletin météo : Chaleur accablante et ambiance moite sur Annecy et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les températures maximales ont grimpé entre 31°C et 36,5°C selon les secteurs du Centre-Est. L'humidité élevée et les rares averses orageuses renforcent la lourdeur ambiante avec un effet « cocotte-minute », poussant l'indice de ressenti (humidex) jusqu'à 39,5 par endroits.",
+        "titre": "Point de situation : Canicule et forte chaleur sur Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les relevés du réseau indiquent des températures de 34°C à 36°C autour du bassin annécien et dans le Centre-Est. En raison de l'humidité stagnante près du lac, l'indice humidex (ressenti) atteint 39 à 41.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui pour une grande partie du Centre-Est (Tn supérieures à 20°C à 23,4°C sur Grenoble, Lyon et les collines). Dans le bassin d'Annecy, la nuit a été particulièrement douce, frôlant le seuil tropical avec des Tn comprises entre 17,2°C et 19,7°C en général, et atteignant 20,1°C sur les pentes d'Annecy-Est."
+        "nuit_tropicale": "Confirmée. Les températures minimales ne sont pas descendues en dessous de 21°C à 23°C la nuit dernière sur l'ensemble de la région."
     },
     "previsions_j5": {
-        "resume": "Il existe un consensus sur une nouvelle hausse des températures avec un pic très chaud (>40°C) au tout début du mois d'août, mais une incertitude grandissante demeure sur la durée exacte de cette vague de chaleur, les derniers modèles ayant revu à la baisse son intensité globale et son étendue.",
-        "changement_depuis_hier": "Les prévisions d'extrême chaleur ont été légèrement modérées : l'épisode caniculaire semble plus court et moins étendu géographiquement qu'initialement modélisé il y a quelques jours.",
-        "date_fin_canicule_estimee": "Début août (après 4 à 5 jours de fortes chaleurs)",
-        "fiabilite_pourcentage": 60
+        "resume": "Les prévisions météo à court terme montrent une incertitude modérée parmi les experts concernant la date exacte de fin de la canicule. Bien qu'une baisse des températures soit anticipée à l'approche du week-end avec l'arrivée d'une dégradation orageuse, les modèles numériques divergent encore sur le timing et l'intensité du rafraîchissement.",
+        "changement_depuis_hier": "Renforcement de la probabilité d'une fin de canicule d'ici la fin du week-end, mais écarts persistants de 24h entre les principaux modèles météorologiques.",
+        "date_fin_canicule_estimee": "Dimanche soir",
+        "fiabilite_pourcentage": 65
     },
     "tendances_longues": {
-        "tendance_generale": "Maintien d'une tendance très chaude à caniculaire à plus de 7 jours. La récurrence de gouttes froides positionnées sur l'Atlantique ou le Portugal continue de faire office de pompe à chaleur, bloquant l'arrivée durable de l'air frais.",
-        "espoir_changement": "Très faible. Les timides tentatives de rafraîchissement restent très modestes, temporaires et limitées. Aucun signal solide de rupture du blocage anticyclonique ou de changement durable de masse d'air n'apparaît."
+        "tendance_generale": "Données insuffisantes : aucun texte de contexte fourni pour analyser la tendance à plus de 7 jours.",
+        "espoir_changement": "Impossible d'évaluer un signal de changement sans informations ou données météo fournies."
     }
 }
