@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-16 00:04",
+    "mise_a_jour": "2026-12-16 15:08",
     "observations": {
-        "titre": "Point de situation météo : Chaleur marquée sur le bassin d'Annecy et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les observations du réseau font état de températures comprises entre 33°C et 36°C sur l'agglomération d'Annecy et le Centre-Est. Avec l'humidité stagnante près du lac, l'indice humidex atteint fréquemment 39 à 41.",
+        "titre": "Point de situation : Forte chaleur et lourdeur sur le bassin d'Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les relevés du réseau indiquent des températures sous abri comprises entre 33°C et 36°C l'après-midi autour du lac d'Annecy. Avec un taux d'humidité élevé, l'indice humidex dépasse fréquemment les 40, rendant l'air particulièrement lourd et étouffant.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, confirmée. Les températures minimales ne descendront pas en dessous de 21°C à 23°C cette nuit sur les zones urbaines et périurbaines."
+        "nuit_tropicale": "Oui, caractérisée par des températures nocturnes qui ne descendent pas en dessous de la barre des 20 à 22°C en secteur urbain et périurbain, limitant fortement le rafraîchissement des logements."
     },
     "previsions_j5": {
-        "resume": "Il existe encore une incertitude marquée parmi les experts concernant le timing précis de la fin de la canicule, en raison d'hésitations sur le positionnement d'une goutte froide apportant une dégradation orageuse.",
-        "changement_depuis_hier": "Les modèles de prévision ont légèrement retardé l'évacuation de l'air chaud par rapport aux simulations de la veille, prolongeant la durée des fortes chaleurs.",
-        "date_fin_canicule_estimee": "Entre dimanche soir et lundi matin",
-        "fiabilite_pourcentage": 60
+        "resume": "Il existe une incertitude modérée parmi les experts. Bien qu'un rafraîchissement accompagné d'orages soit confirmé par l'ouest, la vitesse de décalage de la masse d'air chaud vers l'est fait encore débat entre les principaux modèles météorologiques.",
+        "changement_depuis_hier": "Légère baisse de la fiabilité globale : le décalage de la goutte froide est légèrement retardé par rapport aux simulations de la veille.",
+        "date_fin_canicule_estimee": "Jeudi en fin de journée à vendredi",
+        "fiabilite_pourcentage": 65
     },
     "tendances_longues": {
-        "tendance_generale": "Données insuffisantes dans le contexte fourni pour analyser la tendance à plus de 7 jours.",
-        "espoir_changement": "Impossible de déterminer la fin du blocage anticyclonique ou un changement de masse d'air sans données."
+        "tendance_generale": "À plus de 7 jours, la tendance reste dominée par une incertitude élevée, avec une majorité de scénarios maintenant une dorsale anticyclonique ou un blocage à hautes latitudes.",
+        "espoir_changement": "Les signaux de déblocage franc restent très timides. Bien que quelques scénarios isole de l'instabilité ou une baisse des géopotentiels, aucun changement majeur de masse d'air n'est encore modélisé avec une fiabilité suffisante."
     }
 }
