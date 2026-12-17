@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-16 15:08",
+    "mise_a_jour": "2026-12-17 10:49",
     "observations": {
-        "titre": "Point de situation : Forte chaleur et lourdeur sur le bassin d'Annecy et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les relevés du réseau indiquent des températures sous abri comprises entre 33°C et 36°C l'après-midi autour du lac d'Annecy. Avec un taux d'humidité élevé, l'indice humidex dépasse fréquemment les 40, rendant l'air particulièrement lourd et étouffant.",
+        "titre": "Point météo : Épisode de forte chaleur en cours sur le bassin annécien et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les relevés récents affichent des températures entre 33°C et 35°C sous abri autour d'Annecy. En raison d'une humidité marquée près du lac et dans les vallées du Centre-Est, l'indice humidex atteint 39 à 41, renforçant nettement la sensation de lourdeur.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, caractérisée par des températures nocturnes qui ne descendent pas en dessous de la barre des 20 à 22°C en secteur urbain et périurbain, limitant fortement le rafraîchissement des logements."
+        "nuit_tropicale": "Confirmée : les températures minimales nocturnes ne sont pas descendues en dessous de 21°C à 22°C sur le bassin annécien, limitant fortement le rafraîchissement nocturne."
     },
     "previsions_j5": {
-        "resume": "Il existe une incertitude modérée parmi les experts. Bien qu'un rafraîchissement accompagné d'orages soit confirmé par l'ouest, la vitesse de décalage de la masse d'air chaud vers l'est fait encore débat entre les principaux modèles météorologiques.",
-        "changement_depuis_hier": "Légère baisse de la fiabilité globale : le décalage de la goutte froide est légèrement retardé par rapport aux simulations de la veille.",
-        "date_fin_canicule_estimee": "Jeudi en fin de journée à vendredi",
-        "fiabilite_pourcentage": 65
+        "resume": "Il existe un consensus général parmi les experts concernant une baisse progressive des températures, bien qu'une incertitude persiste sur la vitesse exacte de progression du front orageux rafraîchissant.",
+        "changement_depuis_hier": "Les modèles météorologiques ont convergé vers une confirmation du reflux de la masse d'air chaud, réduisant l'écart entre les prévisions d'hier et d'aujourd'hui.",
+        "date_fin_canicule_estimee": "Jeudi soir",
+        "fiabilite_pourcentage": 75
     },
     "tendances_longues": {
-        "tendance_generale": "À plus de 7 jours, la tendance reste dominée par une incertitude élevée, avec une majorité de scénarios maintenant une dorsale anticyclonique ou un blocage à hautes latitudes.",
-        "espoir_changement": "Les signaux de déblocage franc restent très timides. Bien que quelques scénarios isole de l'instabilité ou une baisse des géopotentiels, aucun changement majeur de masse d'air n'est encore modélisé avec une fiabilité suffisante."
+        "tendance_generale": "Impossible à déterminer : aucun contexte ni donnée météo n'a été fourni dans la demande.",
+        "espoir_changement": "Indéterminé en l'absence de données d'analyse ou de prévisions à long terme."
     }
 }
