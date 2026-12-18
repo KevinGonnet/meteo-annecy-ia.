@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-17 10:49",
+    "mise_a_jour": "2026-12-18 10:22",
     "observations": {
-        "titre": "Point météo : Épisode de forte chaleur en cours sur le bassin annécien et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les relevés récents affichent des températures entre 33°C et 35°C sous abri autour d'Annecy. En raison d'une humidité marquée près du lac et dans les vallées du Centre-Est, l'indice humidex atteint 39 à 41, renforçant nettement la sensation de lourdeur.",
+        "titre": "Point Météo : Chaleur accablante et lourdeur sur le bassin d'Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les relevés du réseau indiquent entre 33°C et 35°C à l'ombre autour du lac d'Annecy. Avec l'humidité stagnante, l'indice humidex atteint 39 à 40, rendant l'air particulièrement étouffant.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Confirmée : les températures minimales nocturnes ne sont pas descendues en dessous de 21°C à 22°C sur le bassin annécien, limitant fortement le rafraîchissement nocturne."
+        "nuit_tropicale": "Oui, les températures ne sont pas descendues en dessous de 21°C à 23°C cette nuit sur les bords du lac et l'agglomération."
     },
     "previsions_j5": {
-        "resume": "Il existe un consensus général parmi les experts concernant une baisse progressive des températures, bien qu'une incertitude persiste sur la vitesse exacte de progression du front orageux rafraîchissant.",
-        "changement_depuis_hier": "Les modèles météorologiques ont convergé vers une confirmation du reflux de la masse d'air chaud, réduisant l'écart entre les prévisions d'hier et d'aujourd'hui.",
-        "date_fin_canicule_estimee": "Jeudi soir",
-        "fiabilite_pourcentage": 75
+        "resume": "Les prévisions météo à court terme font état d'une incertitude persistante entre les experts. Bien qu'une baisse des températures soit anticipée, le timing exact de la dégradation orageuse marquant la fin de la canicule ne fait pas encore consensus parmi les principaux modèles.",
+        "changement_depuis_hier": "Les prévisions d'hier envisageaient un rafraîchissement plus précoce, mais les derniers runs de ce matin ont légèrement retardé l'arrivée de l'air plus frais.",
+        "date_fin_canicule_estimee": "Vendredi 25 août",
+        "fiabilite_pourcentage": 60
     },
     "tendances_longues": {
-        "tendance_generale": "Impossible à déterminer : aucun contexte ni donnée météo n'a été fourni dans la demande.",
-        "espoir_changement": "Indéterminé en l'absence de données d'analyse ou de prévisions à long terme."
+        "tendance_generale": "Données insuffisantes dans le contexte pour établir une tendance macro à plus de 7 jours.",
+        "espoir_changement": "Aucun signal de fin de blocage ou de changement de masse d'air ne peut être identifié sans texte source."
     }
 }
