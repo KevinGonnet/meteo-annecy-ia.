@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-18 10:22",
+    "mise_a_jour": "2026-12-19 09:54",
     "observations": {
-        "titre": "Point Météo : Chaleur accablante et lourdeur sur le bassin d'Annecy et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les relevés du réseau indiquent entre 33°C et 35°C à l'ombre autour du lac d'Annecy. Avec l'humidité stagnante, l'indice humidex atteint 39 à 40, rendant l'air particulièrement étouffant.",
+        "titre": "Point de situation : Chaleur marquée sur Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les relevés du réseau indiquent 34,2°C à la station d'Annecy-Meythet, avec un indice humidex proche de 39 en raison de l'humidité stagnante autour du lac.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, les températures ne sont pas descendues en dessous de 21°C à 23°C cette nuit sur les bords du lac et l'agglomération."
+        "nuit_tropicale": "Oui, le seuil a été franchi avec des minimales nocturnes ne descendant pas sous les 21°C à 22°C en secteur urbain et sur les rives."
     },
     "previsions_j5": {
-        "resume": "Les prévisions météo à court terme font état d'une incertitude persistante entre les experts. Bien qu'une baisse des températures soit anticipée, le timing exact de la dégradation orageuse marquant la fin de la canicule ne fait pas encore consensus parmi les principaux modèles.",
-        "changement_depuis_hier": "Les prévisions d'hier envisageaient un rafraîchissement plus précoce, mais les derniers runs de ce matin ont légèrement retardé l'arrivée de l'air plus frais.",
-        "date_fin_canicule_estimee": "Vendredi 25 août",
+        "resume": "Les modèles météorologiques s'accordent sur une baisse progressive des températures, mais il subsiste des divergences concernant le jour exact du rafraîchissement net, oscillant entre jeudi et samedi selon les régions.",
+        "changement_depuis_hier": "Renforcement de l'incertitude quant à l'arrivée de la goutte froide, retardant potentiellement la fin de la canicule de 24 heures par rapport aux prévisions de la veille.",
+        "date_fin_canicule_estimee": "Fin de semaine (entre vendredi et samedi)",
         "fiabilite_pourcentage": 60
     },
     "tendances_longues": {
-        "tendance_generale": "Données insuffisantes dans le contexte pour établir une tendance macro à plus de 7 jours.",
-        "espoir_changement": "Aucun signal de fin de blocage ou de changement de masse d'air ne peut être identifié sans texte source."
+        "tendance_generale": "Aucune donnée fournie dans le contexte pour analyser la tendance météo à plus de 7 jours.",
+        "espoir_changement": "Impossible de déterminer un signal de fin de blocage ou de changement de masse d'air en l'absence d'informations."
     }
 }
