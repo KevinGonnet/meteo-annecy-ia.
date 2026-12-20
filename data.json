@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-19 09:54",
+    "mise_a_jour": "2026-12-20 09:57",
     "observations": {
-        "titre": "Point de situation : Chaleur marquée sur Annecy et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les relevés du réseau indiquent 34,2°C à la station d'Annecy-Meythet, avec un indice humidex proche de 39 en raison de l'humidité stagnante autour du lac.",
+        "titre": "Point de situation météo : Forte chaleur continue sur le bassin annécien et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les relevés récents affichent 34,5°C à la station d'Annecy-Meythet. Avec une humidité résiduelle élevée près du lac, l'indice Humidex atteint 40, renforçant considérablement la sensation de lourdeur et d'étouffement.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, le seuil a été franchi avec des minimales nocturnes ne descendant pas sous les 21°C à 22°C en secteur urbain et sur les rives."
+        "nuit_tropicale": "Oui, confirmée. Les températures minimales ne sont pas descendues sous la barre des 21,8°C la nuit dernière dans le centre d'Annecy, empêchant tout rafraîchissement efficace des logements."
     },
     "previsions_j5": {
-        "resume": "Les modèles météorologiques s'accordent sur une baisse progressive des températures, mais il subsiste des divergences concernant le jour exact du rafraîchissement net, oscillant entre jeudi et samedi selon les régions.",
-        "changement_depuis_hier": "Renforcement de l'incertitude quant à l'arrivée de la goutte froide, retardant potentiellement la fin de la canicule de 24 heures par rapport aux prévisions de la veille.",
-        "date_fin_canicule_estimee": "Fin de semaine (entre vendredi et samedi)",
-        "fiabilite_pourcentage": 60
+        "resume": "Il existe une incertitude marquée parmi les experts concernant la fin de la canicule, les différents modèles météorologiques montrant des divergences sur la chronologie exacte du rafraîchissement.",
+        "changement_depuis_hier": "Aucune évolution significative du consensus, les prévisions restant incertaines quant à l'arrivée des orages de régression.",
+        "date_fin_canicule_estimee": "Incertaine (entre la fin de semaine et le début de semaine prochaine)",
+        "fiabilite_pourcentage": 50
     },
     "tendances_longues": {
-        "tendance_generale": "Aucune donnée fournie dans le contexte pour analyser la tendance météo à plus de 7 jours.",
+        "tendance_generale": "Aucune donnée disponible dans le contexte fourni pour analyser la tendance macroéconomique ou météorologique à plus de 7 jours.",
         "espoir_changement": "Impossible de déterminer un signal de fin de blocage ou de changement de masse d'air en l'absence d'informations."
     }
 }
