@@ -1,19 +1,6 @@
 {
-    "mise_a_jour": "2026-12-20 09:57",
-    "observations": {
-        "titre": "Point de situation météo : Forte chaleur continue sur le bassin annécien et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les relevés récents affichent 34,5°C à la station d'Annecy-Meythet. Avec une humidité résiduelle élevée près du lac, l'indice Humidex atteint 40, renforçant considérablement la sensation de lourdeur et d'étouffement.",
-        "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, confirmée. Les températures minimales ne sont pas descendues sous la barre des 21,8°C la nuit dernière dans le centre d'Annecy, empêchant tout rafraîchissement efficace des logements."
-    },
-    "previsions_j5": {
-        "resume": "Il existe une incertitude marquée parmi les experts concernant la fin de la canicule, les différents modèles météorologiques montrant des divergences sur la chronologie exacte du rafraîchissement.",
-        "changement_depuis_hier": "Aucune évolution significative du consensus, les prévisions restant incertaines quant à l'arrivée des orages de régression.",
-        "date_fin_canicule_estimee": "Incertaine (entre la fin de semaine et le début de semaine prochaine)",
-        "fiabilite_pourcentage": 50
-    },
-    "tendances_longues": {
-        "tendance_generale": "Aucune donnée disponible dans le contexte fourni pour analyser la tendance macroéconomique ou météorologique à plus de 7 jours.",
-        "espoir_changement": "Impossible de déterminer un signal de fin de blocage ou de changement de masse d'air en l'absence d'informations."
-    }
+    "mise_a_jour": "2026-12-21 11:35",
+    "observations": null,
+    "previsions_j5": null,
+    "tendances_longues": null
 }
