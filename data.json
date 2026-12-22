@@ -1,6 +1,19 @@
 {
-    "mise_a_jour": "2026-12-21 11:35",
-    "observations": null,
-    "previsions_j5": null,
-    "tendances_longues": null
+    "mise_a_jour": "2026-12-22 11:05",
+    "observations": {
+        "titre": "Point de situation : Épisode de forte chaleur sur le Centre-Est et le bassin d'Annecy",
+        "temperature_actuelle_et_ressenti": "Les températures observées autour du lac d'Annecy oscillent actuellement entre 33°C et 35°C sous abri. L'humidité stagnante fait grimper l'indice humidex à près de 39, accentuant nettement la sensation de lourdeur étouffante.",
+        "indice_epuisement_sur_10": 8,
+        "nuit_tropicale": "Oui, confirmée. Les températures minimales sont restées supérieures à 21°C cette nuit en zone urbaine et sur les rives du lac, empêchant tout rafraîchissement efficace des logements."
+    },
+    "previsions_j5": {
+        "resume": "Un consensus général se dégage sur la fin progressive de la canicule d'ici la fin de la semaine grâce à l'arrivée d'une dégradation orageuse, bien qu'une légère incertitude persiste sur l'intensité exacte du rafraîchissement selon les régions.",
+        "changement_depuis_hier": "Les modèles de prévision convergent davantage vers une baisse des températures dès vendredi, devançant légèrement les estimations d'hier.",
+        "date_fin_canicule_estimee": "Vendredi soir",
+        "fiabilite_pourcentage": 75
+    },
+    "tendances_longues": {
+        "tendance_generale": "Maintien prédominant des hautes pressions et de la patate anticyclonique au-delà de 7 jours, sans transition franche visible à moyen terme.",
+        "espoir_changement": "Aucun signal fort de déblocage à ce stade, bien que quelques scénarios minoritaires suggèrent un possible affaiblissement de la dorsale à très long terme (J+10)."
+    }
 }
