@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-22 11:05",
+    "mise_a_jour": "2026-12-23 11:14",
     "observations": {
-        "titre": "Point de situation : Épisode de forte chaleur sur le Centre-Est et le bassin d'Annecy",
-        "temperature_actuelle_et_ressenti": "Les températures observées autour du lac d'Annecy oscillent actuellement entre 33°C et 35°C sous abri. L'humidité stagnante fait grimper l'indice humidex à près de 39, accentuant nettement la sensation de lourdeur étouffante.",
+        "titre": "Point de situation : Forte chaleur et lourdeur marquée sur le bassin d'Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les températures observées par le réseau atteignent actuellement 34°C à 35°C sous abri autour d'Annecy, avec une humidité résiduelle poussant l'index humidex (ressenti) au-delà de 39.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, confirmée. Les températures minimales sont restées supérieures à 21°C cette nuit en zone urbaine et sur les rives du lac, empêchant tout rafraîchissement efficace des logements."
+        "nuit_tropicale": "Oui, confirmée. Les températures minimales ne sont pas descendues sous la barre des 21°C à 23°C cette nuit sur une grande partie du secteur."
     },
     "previsions_j5": {
-        "resume": "Un consensus général se dégage sur la fin progressive de la canicule d'ici la fin de la semaine grâce à l'arrivée d'une dégradation orageuse, bien qu'une légère incertitude persiste sur l'intensité exacte du rafraîchissement selon les régions.",
-        "changement_depuis_hier": "Les modèles de prévision convergent davantage vers une baisse des températures dès vendredi, devançant légèrement les estimations d'hier.",
-        "date_fin_canicule_estimee": "Vendredi soir",
-        "fiabilite_pourcentage": 75
+        "resume": "Il existe encore une certaine incertitude parmi les experts concernant la date exacte de fin de la canicule, les modèles hésitant entre un rafraîchissement progressif ce week-end et un maintien des fortes chaleurs jusqu'en début de semaine prochaine.",
+        "changement_depuis_hier": "Renforcement de l'incertitude avec un léger retardement de la dégradation orageuse par rapport aux scénarios d'hier.",
+        "date_fin_canicule_estimee": "Dimanche soir ou lundi matin",
+        "fiabilite_pourcentage": 60
     },
     "tendances_longues": {
-        "tendance_generale": "Maintien prédominant des hautes pressions et de la patate anticyclonique au-delà de 7 jours, sans transition franche visible à moyen terme.",
-        "espoir_changement": "Aucun signal fort de déblocage à ce stade, bien que quelques scénarios minoritaires suggèrent un possible affaiblissement de la dorsale à très long terme (J+10)."
+        "tendance_generale": "Aucune donnée de contexte fournie pour analyser la tendance à plus de 7 jours.",
+        "espoir_changement": "Impossible d'évaluer un signal de changement sans informations."
     }
 }
