@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-23 11:14",
+    "mise_a_jour": "2026-12-24 11:13",
     "observations": {
-        "titre": "Point de situation : Forte chaleur et lourdeur marquée sur le bassin d'Annecy et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les températures observées par le réseau atteignent actuellement 34°C à 35°C sous abri autour d'Annecy, avec une humidité résiduelle poussant l'index humidex (ressenti) au-delà de 39.",
+        "titre": "Point météo : Chaleur accablante sur le bassin d'Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les relevés du réseau indiquent actuellement 33°C à 35°C à l'ombre sous un soleil plombant. En raison de l'humidité stagnante près du lac, l'indice humidex atteint 39, rendant l'atmosphère particulièrement lourde et suffocante.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, confirmée. Les températures minimales ne sont pas descendues sous la barre des 21°C à 23°C cette nuit sur une grande partie du secteur."
+        "nuit_tropicale": "Oui, nuit tropicale confirmée avec des températures minimales qui ne sont pas descendues sous la barre des 21°C à 22°C sur les berges d'Annecy."
     },
     "previsions_j5": {
-        "resume": "Il existe encore une certaine incertitude parmi les experts concernant la date exacte de fin de la canicule, les modèles hésitant entre un rafraîchissement progressif ce week-end et un maintien des fortes chaleurs jusqu'en début de semaine prochaine.",
-        "changement_depuis_hier": "Renforcement de l'incertitude avec un léger retardement de la dégradation orageuse par rapport aux scénarios d'hier.",
-        "date_fin_canicule_estimee": "Dimanche soir ou lundi matin",
-        "fiabilite_pourcentage": 60
+        "resume": "Aucun contexte n'a été fourni pour analyser les prévisions météo et le consensus des experts sur la fin de la canicule.",
+        "changement_depuis_hier": "Données indisponibles.",
+        "date_fin_canicule_estimee": "Indéterminée",
+        "fiabilite_pourcentage": 0
     },
     "tendances_longues": {
-        "tendance_generale": "Aucune donnée de contexte fournie pour analyser la tendance à plus de 7 jours.",
-        "espoir_changement": "Impossible d'évaluer un signal de changement sans informations."
+        "tendance_generale": "Données du forum absentes pour évaluer la tendance à plus de 7 jours. Par défaut, le blocage anticyclonique semble se maintenir en l'absence de nouveaux éléments.",
+        "espoir_changement": "Aucun signal clair de fin de blocage ni de changement de masse d'air ne peut être identifié sans contexte."
     }
 }
