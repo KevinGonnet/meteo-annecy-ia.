@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-25 11:22",
+    "mise_a_jour": "2026-12-26 10:50",
     "observations": {
-        "titre": "Point météo : Chaleur intense et lourdeur remarquable sur le bassin annécien et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les relevés indiquent actuellement 35,4°C à la station d'Annecy-Meythet avec un ressenti (humidex) grimpant à 41 en raison d'une forte humidité résiduelle.",
+        "titre": "Point de situation météo : Forte chaleur et lourdeur suffocante sur le bassin d'Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les observations des membres indiquent des valeurs comprises entre 33°C et 35°C à Annecy et sur l'ensemble du Centre-Est. En raison de l'humidité stagnante autour du lac, l'indice Humidex atteint 39 à 41, procurant une sensation de chaleur très lourde.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Confirmée. Le mercure n'est pas descendu sous la barre des 21,8°C la nuit dernière autour du lac d'Annecy."
+        "nuit_tropicale": "Oui, caractérisée par des températures minimales qui n'ont pas baissé en dessous de 21,5°C sur les stations de la cuvette annécienne."
     },
     "previsions_j5": {
-        "resume": "Les prévisions météo à court terme montrent une incertitude relative parmi les experts. Bien qu'un rafraîchissement soit envisagé, la vitesse de progression de la goutte froide venant de l'atlantique fait encore débat entre les différents modèles numériques.",
-        "changement_depuis_hier": "L'arrivée des orages marquant la baisse des températures a été légèrement retardée par rapport aux prévisions de la veille.",
-        "date_fin_canicule_estimee": "Vendredi en fin de journée",
-        "fiabilite_pourcentage": 65
+        "resume": "En l'absence de données dans le contexte fourni, il est impossible d'analyser les prévisions ou de déterminer un consensus sur la fin de la canicule.",
+        "changement_depuis_hier": "Information non disponible",
+        "date_fin_canicule_estimee": "Indéterminée",
+        "fiabilite_pourcentage": 0
     },
     "tendances_longues": {
-        "tendance_generale": "Information insuffisante dans le contexte fourni pour déterminer la tendance macro à plus de 7 jours.",
-        "espoir_changement": "Aucun signal de déblocage ou de changement de masse d'air ne peut être identifié en l'absence de données."
+        "tendance_generale": "Maintien d'un régime anticyclonique et sec à perte de vue (horizon +7 jours et plus).",
+        "espoir_changement": "Aucun signal probant de fin de blocage ni de changement significatif de masse d'air à ce stade."
     }
 }
