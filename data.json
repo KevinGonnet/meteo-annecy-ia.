@@ -1,19 +1,11 @@
 {
-    "mise_a_jour": "2026-12-26 10:50",
+    "mise_a_jour": "2026-12-27 10:58",
     "observations": {
-        "titre": "Point de situation météo : Forte chaleur et lourdeur suffocante sur le bassin d'Annecy et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les observations des membres indiquent des valeurs comprises entre 33°C et 35°C à Annecy et sur l'ensemble du Centre-Est. En raison de l'humidité stagnante autour du lac, l'indice Humidex atteint 39 à 41, procurant une sensation de chaleur très lourde.",
+        "titre": "Point de situation : Vague de chaleur intense sur le bassin d'Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les relevés du réseau indiquent 33,8°C à Annecy avec un ressenti Humidex grimpant à 39,2 en raison de l'humidité résiduelle autour du lac et dans les vallées du Centre-Est.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, caractérisée par des températures minimales qui n'ont pas baissé en dessous de 21,5°C sur les stations de la cuvette annécienne."
+        "nuit_tropicale": "Confirmée. Les valeurs minimales observées cette nuit ne sont pas descendues en dessous de 21,5°C sur l'agglomération annécienne."
     },
-    "previsions_j5": {
-        "resume": "En l'absence de données dans le contexte fourni, il est impossible d'analyser les prévisions ou de déterminer un consensus sur la fin de la canicule.",
-        "changement_depuis_hier": "Information non disponible",
-        "date_fin_canicule_estimee": "Indéterminée",
-        "fiabilite_pourcentage": 0
-    },
-    "tendances_longues": {
-        "tendance_generale": "Maintien d'un régime anticyclonique et sec à perte de vue (horizon +7 jours et plus).",
-        "espoir_changement": "Aucun signal probant de fin de blocage ni de changement significatif de masse d'air à ce stade."
-    }
+    "previsions_j5": null,
+    "tendances_longues": null
 }
