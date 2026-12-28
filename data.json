@@ -1,11 +1,19 @@
 {
-    "mise_a_jour": "2026-12-27 10:58",
+    "mise_a_jour": "2026-12-28 12:51",
     "observations": {
-        "titre": "Point de situation : Vague de chaleur intense sur le bassin d'Annecy et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les relevés du réseau indiquent 33,8°C à Annecy avec un ressenti Humidex grimpant à 39,2 en raison de l'humidité résiduelle autour du lac et dans les vallées du Centre-Est.",
+        "titre": "Point météo : Épisode de forte chaleur sur le bassin d'Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les relevés affichent entre 33°C et 35°C à Annecy, avec un ressenti Humidex atteignant 39 à 41 en raison d'une humidité résiduelle marquée.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Confirmée. Les valeurs minimales observées cette nuit ne sont pas descendues en dessous de 21,5°C sur l'agglomération annécienne."
+        "nuit_tropicale": "Oui, températures minimales restées supérieures à 21°C au bord du lac, limitant fortement le rafraîchissement nocturne."
     },
-    "previsions_j5": null,
-    "tendances_longues": null
+    "previsions_j5": {
+        "resume": "Les prévisions météorologiques à court terme montrent une divergence d'opinions parmi les experts. Bien qu'une baisse des températures soit anticipée à l'approche du week-end, l'intensité du rafraîchissement et la trajectoire de la dégradation orageuse font encore l'objet d'incertitudes.",
+        "changement_depuis_hier": "Augmentation de l'incertitude quant à la chronologie exacte du repli des hautes pressions.",
+        "date_fin_canicule_estimee": "Vendredi soir à dimanche selon les régions",
+        "fiabilite_pourcentage": 60
+    },
+    "tendances_longues": {
+        "tendance_generale": "Maintien d'un blocage anticyclonique puissant et durable au-delà de 7 jours, conservant des conditions majoritairement stables et sèches.",
+        "espoir_changement": "Aucun signal robuste de fin de blocage à ce stade. Seuls quelques scénarios isolés suggèrent une possible évolution après J+10, sans confirmation de changement de masse d'air."
+    }
 }
