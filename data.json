@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-30 11:37",
+    "mise_a_jour": "2026-12-31 11:58",
     "observations": {
-        "titre": "Point de situation caniculaire : Annecy et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "34,5 °C relevés sous abri à la station d'Annecy-Meythet, pour un humidex ressenti dépassant 41 en raison du taux d'humidité stagnant.",
+        "titre": "Point météo : Épisode de forte chaleur sur le bassin d'Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les relevés des membres indiquent des températures comprises entre 34°C et 36°C autour du lac d'Annecy, avec un indice Humidex frôlant les 41 en raison de l'humidité stagnante près des masses d'eau.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, confirmée avec une température minimale restée supérieure à 22 °C cette nuit en bord de lac et sur le bassin annecien."
+        "nuit_tropicale": "Nuit tropicale confirmée avec des minimales qui ne sont pas descendues en dessous de 21.5°C à 23°C sur l'agglomération annécienne et les bas de versants."
     },
     "previsions_j5": {
-        "resume": "En l'absence de données fournies dans le contexte du forum, il est impossible de déterminer s'il existe un consensus ou une incertitude parmi les experts concernant la fin de la canicule.",
-        "changement_depuis_hier": "Données insuffisantes",
+        "resume": "Aucun contexte n'a été fourni pour analyser les prévisions météo et évaluer le consensus ou l'incertitude des experts.",
+        "changement_depuis_hier": "Information indisponible en l'absence de données.",
         "date_fin_canicule_estimee": "Indéterminée",
         "fiabilite_pourcentage": 0
     },
     "tendances_longues": {
-        "tendance_generale": "Données insuffisantes dans le contexte fourni pour analyser la tendance macro-météorologique à plus de 7 jours.",
-        "espoir_changement": "Impossible d'identifier un signal de fin de blocage anticyclonique ou de changement de masse d'air sans informations contextuelles."
+        "tendance_generale": "Aucune donnée n'a été fournie dans le contexte pour analyser la tendance macro-analytique à plus de 7 jours.",
+        "espoir_changement": "Impossible à déterminer en l'absence de texte de contexte."
     }
 }
