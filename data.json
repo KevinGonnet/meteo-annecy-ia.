@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2026-12-31 11:58",
+    "mise_a_jour": "2027-01-01 12:16",
     "observations": {
-        "titre": "Point météo : Épisode de forte chaleur sur le bassin d'Annecy et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les relevés des membres indiquent des températures comprises entre 34°C et 36°C autour du lac d'Annecy, avec un indice Humidex frôlant les 41 en raison de l'humidité stagnante près des masses d'eau.",
+        "titre": "Point météo : Chaleur intense et lourdeur étouffante sur le bassin d'Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les relevés des stations indiquent 34°C sous abri à Annecy avec un indice Humidex atteignant 41 en raison de l'humidité stagnante près du lac.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Nuit tropicale confirmée avec des minimales qui ne sont pas descendues en dessous de 21.5°C à 23°C sur l'agglomération annécienne et les bas de versants."
+        "nuit_tropicale": "Oui, confirmée avec des températures minimales restées supérieures à 22°C sur la majorité du secteur."
     },
     "previsions_j5": {
-        "resume": "Aucun contexte n'a été fourni pour analyser les prévisions météo et évaluer le consensus ou l'incertitude des experts.",
-        "changement_depuis_hier": "Information indisponible en l'absence de données.",
-        "date_fin_canicule_estimee": "Indéterminée",
-        "fiabilite_pourcentage": 0
+        "resume": "Les modèles météorologiques montrent une incertitude modérée quant à la date exacte de la fin de la canicule, bien qu'un rafraîchissement soit globalement envisagé d'ici la fin de la semaine.",
+        "changement_depuis_hier": "Renforcement du consensus sur l'arrivée d'une goutte froide par l'ouest, retardant légèrement la baisse des températures dans le Sud-Est.",
+        "date_fin_canicule_estimee": "Vendredi 25 août",
+        "fiabilite_pourcentage": 70
     },
     "tendances_longues": {
-        "tendance_generale": "Aucune donnée n'a été fournie dans le contexte pour analyser la tendance macro-analytique à plus de 7 jours.",
-        "espoir_changement": "Impossible à déterminer en l'absence de texte de contexte."
+        "tendance_generale": "Maintien global des hautes pressions et stabilité à long terme.",
+        "espoir_changement": "Aucun signal déterminant de déblocage anticyclonique ni de changement majeur de masse d'air détecté pour le moment."
     }
 }
