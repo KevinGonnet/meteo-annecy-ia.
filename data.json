@@ -1,19 +1,19 @@
 {
-    "mise_a_jour": "2027-01-01 12:16",
+    "mise_a_jour": "2027-01-02 11:09",
     "observations": {
-        "titre": "Point météo : Chaleur intense et lourdeur étouffante sur le bassin d'Annecy et le Centre-Est",
-        "temperature_actuelle_et_ressenti": "Les relevés des stations indiquent 34°C sous abri à Annecy avec un indice Humidex atteignant 41 en raison de l'humidité stagnante près du lac.",
+        "titre": "Point de situation : Chaleur intense et lourdeur marquée sur le bassin d'Annecy et le Centre-Est",
+        "temperature_actuelle_et_ressenti": "Les stations du secteur indiquent actuellement 33°C à 35°C sous abri dans la cuvette d'Annecy. Avec une humidité résiduelle élevée, l'indice ressenti (Humidex) dépasse localement les 39 à 40.",
         "indice_epuisement_sur_10": 8,
-        "nuit_tropicale": "Oui, confirmée avec des températures minimales restées supérieures à 22°C sur la majorité du secteur."
+        "nuit_tropicale": "Oui, nuit tropicale avérée. Les valeurs minimales ne sont pas descendues sous la barre des 21°C à 23°C autour du lac et sur le réseau urbain, maintenant une sensation d'étouffement continu."
     },
     "previsions_j5": {
-        "resume": "Les modèles météorologiques montrent une incertitude modérée quant à la date exacte de la fin de la canicule, bien qu'un rafraîchissement soit globalement envisagé d'ici la fin de la semaine.",
-        "changement_depuis_hier": "Renforcement du consensus sur l'arrivée d'une goutte froide par l'ouest, retardant légèrement la baisse des températures dans le Sud-Est.",
-        "date_fin_canicule_estimee": "Vendredi 25 août",
-        "fiabilite_pourcentage": 70
+        "resume": "Les prévisions à court terme montrent une incertitude parmi les experts : certains modèles anticipent un rafraîchissement progressif tandis que d'autres maintiennent des températures élevées, empêchant un consensus clair sur la fin de la canicule.",
+        "changement_depuis_hier": "L'incertitude s'est accentuée par rapport à la veille en raison de divergences accrues entre les modèles de prévision.",
+        "date_fin_canicule_estimee": "Indéterminée (scénarios oscillant entre 38 et 72 heures)",
+        "fiabilite_pourcentage": 50
     },
     "tendances_longues": {
-        "tendance_generale": "Maintien global des hautes pressions et stabilité à long terme.",
-        "espoir_changement": "Aucun signal déterminant de déblocage anticyclonique ni de changement majeur de masse d'air détecté pour le moment."
+        "tendance_generale": "Données insuffisantes dans le contexte fourni pour évaluer la tendance anticyclonique à plus de 7 jours.",
+        "espoir_changement": "Aucun signal de changement de masse d'air ou de fin de blocage ne peut être identifié sans informations contextuelles."
     }
 }
